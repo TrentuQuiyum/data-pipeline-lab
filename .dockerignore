@@ -1,0 +1,13 @@
+.git
+.gitignore
+.pytest_cache
+.ruff_cache
+.venv
+__pycache__
+*.pyc
+
+data/warehouse/*.duckdb
+data/warehouse/*.wal
+reports/*.csv
+reports/*.md
+!reports/.gitkeep

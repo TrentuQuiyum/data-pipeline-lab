@@ -1,0 +1,6 @@
+customer_id,customer_name,signup_date,segment,country
+C001,Amina Rahman,2025-01-15,consumer,CA
+C002,Noah Smith,2025-01-28,small_business,US
+C003,Sophia Chen,2025-02-11,consumer,US
+C004,Liam Patel,2025-02-19,enterprise,CA
+C005,Maya Johnson,2025-03-05,small_business,US

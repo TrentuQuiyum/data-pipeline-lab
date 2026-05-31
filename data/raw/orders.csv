@@ -1,0 +1,11 @@
+order_id,customer_id,order_ts,product_category,quantity,unit_price,status
+O1001,C001,2026-05-01 09:14:00,books,2,18.50,completed
+O1002,C002,2026-05-01 10:45:00,software,1,149.00,completed
+O1003,C001,2026-05-02 13:20:00,office,5,7.25,completed
+O1004,C003,2026-05-02 15:05:00,hardware,1,89.99,returned
+O1005,C004,2026-05-03 08:30:00,software,3,99.00,completed
+O1006,C005,2026-05-03 12:10:00,books,4,14.00,completed
+O1007,C002,2026-05-04 16:44:00,office,10,3.50,completed
+O1008,C003,2026-05-04 17:10:00,hardware,2,45.00,completed
+O1009,C004,2026-05-05 11:21:00,software,1,199.00,completed
+O1010,C005,2026-05-05 14:55:00,books,1,22.00,cancelled

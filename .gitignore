@@ -1,0 +1,10 @@
+.pytest_cache/
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+data/warehouse/*.duckdb
+data/warehouse/*.wal
+reports/*.csv
+reports/*.md
+!reports/.gitkeep
